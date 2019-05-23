@@ -26,3 +26,5 @@ flèche avant après pour passer aux suivantes
 1. diaporama
 2. temps
 3. "top"
+
+ * retourner à l'image précédente
