@@ -10,3 +10,9 @@ MODES de BASE
 * flèche avant après pour passer aux suivantes
 
 * retourner à l'image précédente
+
+* virer de l'interface ce que je n'ai finalement pas fait
+
+* "documenter" vite fait les raccourcis
+
+* faire une version exécutable
