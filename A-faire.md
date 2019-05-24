@@ -1,13 +1,5 @@
- - système de catégorisation d'images (phase intro, normal, final)
-- raccourcis pour catégoriser une image (mode visualisation de cette catégorisation)
-- raccourci pour passer à la phase suivante
- - véritable plein écran
 
-MODES de BASE
-1. vidéo aléatoire
-2. images aléatoires diapo (avec case à cocher pour "animées", "non animées")
- 
-* flèche avant après pour passer aux suivantes
+* véritable plein écran
 
 * retourner à l'image précédente
 
