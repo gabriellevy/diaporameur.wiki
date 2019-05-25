@@ -1,4 +1,4 @@
-* flèche droite : image suivante
+* flèche droite : image suivante, flèche gauche : retour image précédente
 * flèche bas : pause
 * 1 (pavé numérique) : passe l'image en catégorie intro
 * 2 (pavé numérique) : passe l'image en catégorie normal
