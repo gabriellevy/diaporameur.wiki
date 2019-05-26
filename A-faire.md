@@ -1,1 +1,1 @@
-plus rien !
+* rendre le dossier de lecture paramétrable ou plus flexible
